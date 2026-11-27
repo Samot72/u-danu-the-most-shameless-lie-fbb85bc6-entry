@@ -5,7 +5,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
-const LINE = "I read your entire message.";
+const LINE = "I read every single word.";
 
 function fail(msg: string): never {
   throw new Error(msg);
